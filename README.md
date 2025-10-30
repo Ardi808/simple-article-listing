@@ -36,7 +36,7 @@
 
 ## Overview
 
-![screenshot]()
+![screenshot](screenshot/127.0.0.1_5500_index.html%20(4).png)
 
 This project is a **Simple Article Listing** page built as part of a [devChallenges.io](https://devchallenges.io) challenge.  
 It displays a clean, responsive list of tech-related articles using modern HTML and CSS techniques.  
