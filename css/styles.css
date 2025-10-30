@@ -1,0 +1,129 @@
+:root {
+  --black: rgb(0, 0, 0);
+  --black-dikit: rgb(137, 137, 137);
+}
+
+/* ===== RESET & GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  transition: .3s;
+  box-sizing: border-box;
+  font-family: roboto, Arial, Helvetica, sans-serif;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  display: block;
+  border-radius: 10px;
+}
+
+/* ===== STRUCTURE ===== */
+main {
+  width: 70%;
+  height: 100vh;
+  margin: 2rem auto;
+}
+
+head,
+.separator,
+.one,
+.two,
+.three,
+footer {
+  margin: 2rem 0;
+}
+
+/* ===== HEADER ===== */
+.main {
+  text-align: center;
+}
+
+/* ===== SEPARATOR ===== */
+.separator {
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== ARTICLE SECTIONS ===== */
+.one,
+.two,
+.three {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* ===== TEXT CONTENT ===== */
+.text h2,
+.text p {
+  margin: 1rem;
+}
+
+.text h2 {
+  color: var(--black);
+}
+
+.text p {
+  color: var(--black-dikit);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+}
+
+footer a {
+  text-decoration: none;
+  color: var(--black);
+  cursor: pointer;
+  transition: .3s;
+}
+
+footer a:hover {
+  color: blue;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 1350px) {
+  body {
+    font-size: 100%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  body {
+    font-size: 90%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  body {
+    font-size: 85%;
+  }
+
+  main {
+    width: 90%;
+  }
+
+  .one,
+  .two,
+  .three {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1rem;
+    margin: .5rem;
+  }
+
+  .text h2,
+  .text p {
+    margin: .5rem 0;
+  }
+}
